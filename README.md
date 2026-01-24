@@ -127,6 +127,6 @@ pip install -r requirements.txt
 
 (Note: Create a `requirements.txt` with: `Pillow`, `numpy`, `pdfplumber`)
 
-## Author
+## Author: Noor Kasem, Cursor AI
 
 Created to recreate pattern coloring figures from source images.
